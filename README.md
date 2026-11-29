@@ -1,6 +1,6 @@
 <div align="center" style="text-align: center">
 <img src="images/ossu-logo.webp" alt="Open Source Society logo"/>
-<h3>Open Source Society University</h3>
+<h3>Open Source Society University</h3><!-- Lab 12 enhancement by Team HeritageTrail (Rohan) -->
 <p>
   Path to a free self-taught education in Computer Science!
 </p>
