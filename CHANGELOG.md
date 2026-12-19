@@ -98,7 +98,7 @@ Complete overhaul of program structure
 - Consolidated free-books.md and paid-books.md into readings.md
 - Consolidated free-courses.md and paid-courses.md into courses.md
 - Replace old "How to Code" with new "How to Code" (Software Development MicroMasters)
-- Replace Princeton Algorithms (moved to [alternative courses](#extras/courses.md)) with Stanford Algorithms
+- Replace Princeton Algorithms (moved to [alternative courses](extras/courses.md)) with Stanford Algorithms
 
 ### Added
 - Indicate prerequisites for all courses
